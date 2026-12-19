@@ -26,7 +26,17 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+<img width="567" height="555" alt="Screenshot 2026-12-19 212427" src="https://github.com/user-attachments/assets/80b9e9ce-6e6d-4b9f-b38f-b7c05e962361" />
+
+
+<img width="661" height="632" alt="Screenshot 2026-12-19 212455" src="https://github.com/user-attachments/assets/4ecad434-e4c6-4996-b286-0c643d0bc3c9" />
+
 
 ## Sample Output
+
+<img width="281" height="352" alt="Screenshot 2026-12-19 212508" src="https://github.com/user-attachments/assets/dd9b896b-4ef1-440f-9356-3aa84d44d1a4" />
+
+### Result 
+
+A Python program was written using multilevel inheritance where Employee inherits from Person and Manager inherits from Employee, allowing a Manager object to access attributes and methods across all three levels.
 
