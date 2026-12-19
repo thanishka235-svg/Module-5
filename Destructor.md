@@ -21,9 +21,14 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+<img width="431" height="337" alt="Screenshot 2026-12-19 211033" src="https://github.com/user-attachments/assets/91f4c7e3-4a10-440a-8b2e-615456d58537" />
+
 
 ## 🧪 Output
+<img width="290" height="72" alt="Screenshot 2026-12-19 211041" src="https://github.com/user-attachments/assets/d60671cf-259f-47ca-8ccb-71297ffe352c" />
+
 
 ## Result
+A Demo class was created with an __init__ constructor that initializes status to "Alive" and prints it, along with a __del__ destructor that prints a message when the object is deleted using del.2
 
