@@ -30,5 +30,4 @@ The program defines a class `Demo` with:
 
 
 ## Result
-A Demo class was created with an __init__ constructor that initializes status to "Alive" and prints it, along with a __del__ destructor that prints a message when the object is deleted using del.2
-
+A Demo class was created with an __init__ constructor that initializes status to "Alive" and prints it, along with a __del__ destructor that prints a message when the object is deleted using del.2 .
