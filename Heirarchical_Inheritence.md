@@ -42,5 +42,6 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 ## Sample Output
 <img width="320" height="537" alt="Screenshot 2026-12-19 212114" src="https://github.com/user-attachments/assets/901279d3-7e29-4bff-8ef7-98e77fe749cd" />
 
-Result
+### Result
+
 A Python program was written using hierarchical inheritance with Details as the base class (name, age, getName(), getAge()) and Employee (employee_id, department, getEmployeeDetails()) and Patient (patient_id, disease, getPatientDetails()) as derived classes to input and display records for both.
