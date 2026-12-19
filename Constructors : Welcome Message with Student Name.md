@@ -11,9 +11,13 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+<img width="487" height="305" alt="Screenshot 2026-12-19 210919" src="https://github.com/user-attachments/assets/77d7128b-50b8-4bcb-9413-39516d2ce901" />
 
-Add code here
+
 
 ## Output
+<img width="367" height="105" alt="Screenshot 2026-12-19 210925" src="https://github.com/user-attachments/assets/7a21cc4a-de0d-4ca8-a05a-eeb63eddd06a" />
+
 
 ## Result
+A Python program was written using a Student class with an __init__ constructor that stores the user's input in self.a and a show method that prints the constructor message and welcome greeting.
